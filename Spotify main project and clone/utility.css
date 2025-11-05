@@ -1,0 +1,180 @@
+.flex{
+    display:flex;
+
+}
+
+
+/* .border{
+    border: 2px solid blue;
+    /* margin: 3px; 
+}
+*/
+.invert{
+cursor: pointer;
+    filter: invert(1);
+}
+
+.bg-grey{
+    background-color:#121212;
+  
+}
+
+.bg-black{
+    background-color:black;
+}
+
+.bg-darkgrey{
+    background-color:#141414;
+}
+
+.rounded{
+    border-radius: 7px;
+}
+
+.rounded-2{
+    border-radius: 10px;
+    border-style: none;
+    padding: 30px;
+}
+ 
+.m-1{
+margin: 0px 8px;
+}
+
+.p-1{
+    padding: 24px;
+}
+  
+.p-2{
+    padding: 5px;
+}
+.m-2{
+    margin-right: 30px;
+}
+
+
+.a-1{
+    align-items: center;
+    align-content: center; 
+}
+
+.s-one{
+    font-size: 16px;    
+}
+.s-one:hover{
+    font-size: 17px;
+    color: whitesmoke;
+}
+
+
+.r-1{
+    border: 1px solid white;
+    border-radius:25px;
+    right: 18px;
+}
+
+
+   .r-4{
+    width: 121px;
+    position: absolute;
+    height: 44px;
+    border-radius: 33px;
+    border: 1px solid white;
+}
+
+
+.bg-lightgrey{
+   background-color:  #1f1f1f;
+}
+.c-1{
+  color:#aaaaaa;
+}
+
+
+.f-1{
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.f-2{
+    font-size: 12px;
+    font-weight: 200;
+}
+
+
+.img-1{
+    width: 35px;
+}
+
+
+.h-1:hover{
+    width: 28px;
+    
+}
+
+.h-2:hover{
+
+  color: whitesmoke;
+
+}
+
+.h-3:hover{
+    width: 24px;
+
+}
+
+.s-2{
+    border: 1px solid white;
+    border-radius: 23px;
+    border-style: none;
+}
+
+
+.ham-1{
+    width: 30px;
+}
+
+.ab-1{
+    position: absolute;
+top: 16px ;
+}
+
+.al-1{
+  right:16rem;
+}
+
+.al-2{
+ top:24px;
+    right: 10rem ;
+}
+
+
+/* For Chrome, Edge, and Safari */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e1e1e; /* Dark background */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #555; /* Darker thumb */
+    border-radius: 10px;
+    border: 2px solid #1e1e1e; /* Creates padding inside */
+    transition: background-color 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #888; /* Lighter on hover */
+}
+
+/* Smooth scrolling behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    overflow-x: hidden;
+}
